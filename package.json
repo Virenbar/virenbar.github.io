@@ -33,7 +33,7 @@
     "better-sqlite3": "^13.2.0",
     "eslint": "^10.17.0",
     "nuxt": "^4.7.1",
-    "sass": "^1.109.0",
+    "sass": "^2.3.0",
     "sass-loader": "^17.2.0",
     "sitemap": "^9.0.1",
     "typescript": "^7.1.2",
