@@ -15,25 +15,28 @@
           {{ $t("home.P2") }}
         </p>
         <p class="d-flex flex-wrap justify-content-center">
-          <a class="m-2" href="https://github.com/virenbar" target="_blank">
+          <a class="m-2" href="https://github.com/virenbar" target="_blank" title="GitHub">
             <font-awesome-icon icon="fa-brands fa-github" size="2xl" />
           </a>
-          <a class="m-2" href="https://steamcommunity.com/id/virenbar" target="_blank">
+          <a class="m-2" href="https://steamcommunity.com/id/virenbar" target="_blank" title="Steam">
             <font-awesome-icon icon="fa-brands fa-steam" size="2xl" />
           </a>
-          <a class="m-2" href="https://t.me/Virenbar" target="_blank">
+          <a class="m-2" href="https://t.me/Virenbar" target="_blank" title="Telegram">
             <font-awesome-icon icon="fa-brands fa-telegram" size="2xl" />
           </a>
-          <a class="m-2" href="https://vk.com/virenbar" target="_blank">
+          <a class="m-2" href="https://vk.ru/virenbar" target="_blank" title="VK">
             <font-awesome-icon icon="fa-brands fa-vk" size="2xl" />
           </a>
           <!-- <a class="m-2" href="https://open.spotify.com/user/virenbar" target="_blank">
             <font-awesome-icon icon="fa-brands fa-spotify" size="2xl" /> Spotify идёт нахуй
           </a> -->
-          <!-- <a class="m-2" href="https://music.yandex.ru/users/AD-42/playlists" target="_blank">
-            <IconYM class="fa-2xl" /> Сломано яндексом
-          </a> -->
-          <a class="m-2" href="https://www.youtube.com/@VirenbarVideos" target="_blank">
+          <a class="m-2" href="https://music.yandex.ru/playlists/lk.34d4fb30-a727-43fa-9ffc-e6927e425333" target="_blank" title="Яндекс Музыка">
+            <IconYM class="fa-2xl" /> <!-- Плейлист избранного, профиля пользователя больше нет -->
+          </a>
+          <a class="m-2" href="https://listenbrainz.org/user/Virenbar/" target="_blank" title="ListenBrainz">
+            <IconLB class="fa-2xl" />
+          </a>
+          <a class="m-2" href="https://www.youtube.com/@VirenbarVideos" target="_blank" title="YouTube">
             <font-awesome-icon icon="fa-brands fa-youtube" size="2xl" />
           </a>
           <!-- <a class="m-2" data-bs-toggle="modal" data-bs-target="#discordModal">
