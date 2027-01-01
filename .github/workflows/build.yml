@@ -28,7 +28,7 @@ jobs:
 
       - name: Build website
         run: |
-          yarn install --immutable --immutable-cache --check-cache
+          yarn install --immutable
           yarn generate
 
       - name: Upload artifact
